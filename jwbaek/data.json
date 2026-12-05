@@ -24,6 +24,34 @@
     }
   },
   "items": [
+{
+      "type": "text",
+      "hide": false,
+      "align": "center",
+      "backgroundColor": "",
+      "borderColor": "",
+      "eyebrow": "",
+      "title": "Contact",
+      "titleColor": "#fff",
+      "titleShadow": "rgb(19 19 19 / 40%) 0px 1px 4px",
+      "body": "[문의]\njwbaek96@gmail.com\n혹은 인스타그램 DM으로 연락주세요.",
+      "bodyColor": "#fff",
+      "bodyShadow": "rgb(19 19 19 / 80%) 0px 1px 4px"
+    },
+{
+      "type": "link",
+      "hide": false,
+      "title": "jwbaek96@gmail.com",
+      "description": "Email | 이메일",
+      "url": "mailto:jwbaek96@gmail.com",
+      "image": {
+        "enabled": true,
+        "hide": false,
+        "useFavicon": false,
+        "src": "assets/link-mail.svg",
+        "alt": ""
+      }
+    },
     {
       "type": "link",
       "hide": false,
@@ -70,20 +98,6 @@
       }
     },
     {
-      "type": "link",
-      "hide": false,
-      "title": "jwbaek96@gmail.com",
-      "description": "Email | 이메일",
-      "url": "mailto:jwbaek96@gmail.com",
-      "image": {
-        "enabled": true,
-        "hide": false,
-        "useFavicon": false,
-        "src": "assets/link-mail.svg",
-        "alt": ""
-      }
-    },
-    {
       "type": "image",
       "hide": true,
       "src": "assets/postcard.svg",
@@ -103,20 +117,6 @@
       "bodyColor": "",
       "bodyShadow": "",
       "body": ""
-    },
-    {
-      "type": "text",
-      "hide": false,
-      "align": "center",
-      "backgroundColor": "",
-      "borderColor": "",
-      "eyebrow": "",
-      "title": "Contact",
-      "titleColor": "#fff",
-      "titleShadow": "rgb(19 19 19 / 40%) 0px 1px 4px",
-      "body": "[문의]\njwbaek96@gmail.com\n혹은 인스타그램 DM으로 연락주세요.",
-      "bodyColor": "#fff",
-      "bodyShadow": "rgb(19 19 19 / 80%) 0px 1px 4px"
     }
   ]
 }
