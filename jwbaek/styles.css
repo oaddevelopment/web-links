@@ -1,0 +1,115 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css");
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Noto+Sans+KR:wght@400;500;600;700&display=swap");
+
+:root {
+  color: #2a2b29;
+  font-family: "Pretendard Variable", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { font: inherit; }
+button:focus-visible, a:focus-visible { outline: 3px solid #6d8b63; outline-offset: 4px; }
+.page-background { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+.page { position: relative; z-index: 1; padding: 38px 20px 35px; }
+.shell { max-width: 580px; margin: 0 auto; }
+.section-eyebrow, .image-caption {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.profile-card {
+  position: relative;
+  overflow: hidden;
+  min-height: 363px;
+  padding: 22px 24px 32px;
+  margin-bottom: 11px;
+  border: 1px solid rgba(255,255,255,.8);
+  border-radius: 22px;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(19, 19, 19, 0.192);
+  box-shadow: 0 12px 35px rgba(77, 89, 68, .07);
+  backdrop-filter: blur(20px);
+}
+.portrait-button {
+  display: block;
+  width: 104px;
+  height: 104px;
+  margin: 40px auto 16px;
+  padding: 4px;
+  border: 1px solid rgba(255,255,255,.9);
+  border-radius: 50%;
+  background: rgba(255,255,255,.45);
+  cursor: zoom-in;
+}
+.portrait { width: 100%; height: 100%; display: block; border-radius: 50%; object-fit: cover; }
+.profile-name, .section-title { font-family: "DM Serif Display", "Pretendard Variable", "Noto Sans KR", Georgia, serif; font-weight: 400; }
+.profile-name { margin: 0; color: #354235; font-size: clamp(32px, 7vw, 39px); line-height: 1.15; }
+.profile-handle { margin: 8px 0 0; color: #748270; font-size: 16px; }
+.profile-description { color: #5e6b5c; font-size: 14px; line-height: 1.45; white-space: pre-line; }
+.items { display: flex; flex-direction: column; gap: 11px; }
+.text-item { padding: 31px 4px 10px; }
+.section-eyebrow { margin: 0 0 10px; color: #8c9a84; }
+.section-title { margin: 0; font-size: 31px; line-height: 1.1; }
+.section-body { margin: 9px 0 0; color: #899184; font-size: 12px; line-height: 1.7; white-space: pre-line; }
+.link-item {
+  display: flex;
+  align-items: center;
+  min-height: 78px;
+  padding: 12px 18px 12px 12px;
+  border: 1px solid #e8ebe3;
+  border-radius: 13px;
+  background: rgba(255,255,255,.93);
+  color: inherit;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(69, 81, 60, .035);
+  transition: transform .2s, box-shadow .2s;
+}
+a.link-item:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(69,81,60,.1); }
+.link-image { display: block; flex: 0 0 52px; width: 52px; height: 52px; margin-right: 15px; overflow: hidden; border-radius: 9px; }
+.link-image-content { display: block; width: 100%; height: 100%; object-fit: cover; }
+.link-content { display: flex; flex: 1; flex-direction: column; gap: 5px; min-width: 0; }
+.link-title { font-size: 14px; font-weight: 700; }
+.link-description { color: #000; font-size: 12px; white-space: pre-line; }
+.image-item { margin: 16px 0 0; }
+.image-action { display: block; width: 100%; padding: 0; overflow: hidden; border: 0; border-radius: 14px; background: #e6e9db; }
+button.image-action { cursor: zoom-in; }
+a.image-action { cursor: pointer; }
+.feature-image { display: block; width: 100%; height: auto; }
+.image-caption { margin: 12px 2px 0; color: #9aa493; }
+.image-item + .text-item { padding-top: 23px; }
+.error { max-width: 580px; margin: 70px auto; padding: 20px; border-radius: 12px; background: white; line-height: 1.6; }
+.error { color: #a13d39; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.page-skeleton { max-width: 580px; margin: 0 auto; }
+.skeleton-profile { display: flex; min-height: 363px; margin-bottom: 11px; padding: 62px 24px 32px; flex-direction: column; align-items: center; border-radius: 22px; background: rgba(255,255,255,.55); }
+.skeleton-block, .is-loading, .background-loading {
+  background-image: linear-gradient(90deg, #e6e9e3 25%, #f5f6f3 50%, #e6e9e3 75%);
+  background-size: 200% 100% !important;
+  animation: skeleton-shimmer 1.5s ease-in-out infinite;
+}
+.skeleton-avatar { width: 104px; height: 104px; border-radius: 50%; }
+.skeleton-name { width: 55%; height: 32px; margin-top: 20px; border-radius: 6px; }
+.skeleton-line { width: 24%; height: 14px; margin-top: 12px; border-radius: 4px; }
+.skeleton-description { width: 65%; height: 36px; margin-top: 20px; border-radius: 4px; }
+.skeleton-link { display: flex; align-items: center; height: 78px; margin-bottom: 11px; padding: 12px; border-radius: 13px; background: rgba(255,255,255,.75); }
+.skeleton-icon { width: 52px; height: 52px; border-radius: 9px; }
+.skeleton-link-text { width: 40%; height: 24px; margin-left: 15px; border-radius: 4px; }
+.is-loading > img { visibility: hidden; }
+.image-action.is-loading { aspect-ratio: 16 / 9; }
+.lightbox.is-loading { min-height: 180px; }
+@keyframes skeleton-shimmer { to { background-position: -200% 0; } }
+.lightbox { width: min(90vw, 900px); max-width: 90vw; max-height: 90vh; padding: 0; border: 0; background: transparent; }
+.lightbox::backdrop { background: rgba(26, 34, 26, .8); }
+.lightbox-image { display: block; max-width: 100%; max-height: 90vh; margin: auto; object-fit: contain; }
+.lightbox-close { position: absolute; top: 8px; right: 8px; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: rgba(0,0,0,.6); color: #fff; font-size: 28px; line-height: 1; cursor: pointer; }
+@media (max-width: 480px) {
+  .page { padding: 24px 16px 30px; }
+  .profile-card { min-height: 350px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .link-item { transition: none; }
+  .skeleton-block, .is-loading, .background-loading { animation: none; }
+}

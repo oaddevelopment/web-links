@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 470">
+  <rect width="1100" height="470" fill="#e4e9d9"/>
+  <circle cx="960" cy="75" r="185" fill="#d8e2ce"/>
+  <circle cx="100" cy="420" r="150" fill="#d8e2ce"/>
+  <rect x="31" y="31" width="1038" height="408" rx="4" fill="none" stroke="#bdcbb4" stroke-width="2"/>
+  <text x="550" y="130" text-anchor="middle" fill="#8a9b80" font-family="Arial, sans-serif" font-size="16" font-weight="bold" letter-spacing="5">A LITTLE REMINDER</text>
+  <text x="550" y="223" text-anchor="middle" fill="#526a51" font-family="Georgia, serif" font-style="italic" font-size="61">Good things grow</text>
+  <text x="550" y="295" text-anchor="middle" fill="#526a51" font-family="Georgia, serif" font-style="italic" font-size="61">at their own pace.</text>
+  <text x="550" y="357" text-anchor="middle" fill="#90a088" font-family="Arial, sans-serif" font-size="14" letter-spacing="4">TAKE YOUR TIME, ALWAYS</text>
+  <g transform="translate(152 198)" fill="#faf6e9"><ellipse rx="12" ry="30"/><ellipse rx="12" ry="30" transform="rotate(60)"/><ellipse rx="12" ry="30" transform="rotate(120)"/><circle r="10" fill="#d9b677"/></g>
+  <g transform="translate(938 275)" fill="#faf6e9"><ellipse rx="10" ry="25"/><ellipse rx="10" ry="25" transform="rotate(60)"/><ellipse rx="10" ry="25" transform="rotate(120)"/><circle r="8" fill="#d9b677"/></g>
+  <path d="M152 230q-5 50-30 85m816-13q5 38 25 58" fill="none" stroke="#8ca182" stroke-width="3"/>
+  <path d="M128 299q-26-20-35-9 10 18 32 15m833 42q21-19 34-10-6 15-30 16" fill="#a6b99b"/>
+</svg>

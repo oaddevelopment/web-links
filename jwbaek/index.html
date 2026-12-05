@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f3ee">
+    <title></title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-background" id="page-background" aria-hidden="true"></div>
+    <main class="page" id="app" aria-live="polite" aria-busy="true">
+      <div class="page-skeleton" aria-hidden="true">
+        <div class="skeleton-profile">
+          <div class="skeleton-block skeleton-avatar"></div>
+          <div class="skeleton-block skeleton-name"></div>
+          <div class="skeleton-block skeleton-line"></div>
+          <div class="skeleton-block skeleton-description"></div>
+        </div>
+        <div class="skeleton-link"><div class="skeleton-block skeleton-icon"></div><div class="skeleton-block skeleton-link-text"></div></div>
+        <div class="skeleton-link"><div class="skeleton-block skeleton-icon"></div><div class="skeleton-block skeleton-link-text"></div></div>
+        <div class="skeleton-link"><div class="skeleton-block skeleton-icon"></div><div class="skeleton-block skeleton-link-text"></div></div>
+      </div>
+      <p class="visually-hidden" role="status">페이지를 불러오는 중입니다.</p>
+    </main>
+    <dialog class="lightbox" id="lightbox" aria-label="이미지 크게 보기">
+      <button class="lightbox-close" type="button" aria-label="이미지 닫기">×</button>
+      <img class="lightbox-image" alt="">
+    </dialog>
+  </body>
+</html>

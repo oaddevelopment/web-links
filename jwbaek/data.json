@@ -1,0 +1,122 @@
+{
+  "site": {
+    "title": "JONGWHOUN BAEK | ARTIST",
+    "background": {
+      "hide": false,
+      "type": "image",
+      "value": "assets/bg.jpg"
+    }
+  },
+  "profile": {
+    "hide": false,
+    "name": "JONGWHOUN BAEK",
+    "nameColor": "#fff",
+    "handle": "백종훈",
+    "handleColor": "#fff",
+    "description": "🖼️ Lenticular • TouchDesigner & AI based\n🧑🏼‍💻오에이디웹 대표 |  웹사이트 외주 개발\n📍 Seoul, South Korea | 서울 강서구\n",
+    "descriptionColor": "#fff",
+    "image": "assets/profile1.jpg",
+    "imageAlt": "",
+    "background": {
+      "hide": false,
+      "type": "color",
+      "value": "rgb(28 28 28 / 20%)"
+    }
+  },
+  "items": [
+    {
+      "type": "link",
+      "hide": false,
+      "title": "@jonghwoun.baek.art",
+      "description": "Instagram | 인스타그램\n피지컬 아트 및 전시 활동 등 아카이빙",
+      "url": "https://www.instagram.com/jongwhoun.baek.art/",
+      "newTab": true,
+      "image": {
+        "enabled": true,
+        "hide": false,
+        "useFavicon": true,
+        "src": "assets/instagram_icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "type": "link",
+      "hide": false,
+      "title": "@jwbaek.art.digital",
+      "description": "디지털 아트 위주 아카이빙 계정\nInstagram | 인스타그램",
+      "url": "https://www.instagram.com/jwbaek.art.digital/",
+      "newTab": true,
+      "image": {
+        "enabled": true,
+        "hide": false,
+        "useFavicon": true,
+        "src": "assets/instagram_icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "type": "link",
+      "hide": false,
+      "title": "OADWEB | 오에이디웹",
+      "description": "Website | 웹사이트 제작이 필요하시다면 문의주세요:)",
+      "url": "https://oadweb.com/",
+      "newTab": true,
+      "image": {
+        "enabled": true,
+        "hide": false,
+        "useFavicon": true,
+        "src": "https://oadweb.com./assets/logo.png",
+        "alt": ""
+      }
+    },
+    {
+      "type": "link",
+      "hide": false,
+      "title": "jwbaek96@gmail.com",
+      "description": "Email | 이메일",
+      "url": "mailto:jwbaek96@gmail.com",
+      "image": {
+        "enabled": true,
+        "hide": false,
+        "useFavicon": false,
+        "src": "assets/link-mail.svg",
+        "alt": ""
+      }
+    },
+    {
+      "type": "image",
+      "hide": true,
+      "src": "assets/postcard.svg",
+      "alt": "",
+      "label": "",
+      "action": "zoom"
+    },
+    {
+      "type": "text",
+      "hide": true,
+      "align": "left",
+      "backgroundColor": "",
+      "borderColor": "",
+      "eyebrow": "",
+      "titleColor": "",
+      "titleShadow": "",
+      "bodyColor": "",
+      "bodyShadow": "",
+      "body": ""
+    },
+    {
+      "type": "text",
+      "hide": false,
+      "align": "center",
+      "backgroundColor": "",
+      "borderColor": "",
+      "eyebrow": "",
+      "title": "Contact",
+      "titleColor": "#fff",
+      "titleShadow": "rgb(19 19 19 / 40%) 0px 1px 4px",
+      "body": "[문의]\njwbaek96@gmail.com\n혹은 인스타그램 DM으로 연락주세요.",
+      "bodyColor": "#fff",
+      "bodyShadow": "rgb(19 19 19 / 80%) 0px 1px 4px"
+    }
+  ]
+}
