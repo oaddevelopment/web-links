@@ -16,7 +16,7 @@ python -m http.server 8000
 
 ## 콘텐츠 수정
 
-`data.json`을 수정합니다. JSON은 주석과 마지막 쉼표를 허용하지 않습니다. 이미지는 `assets` 폴더에 넣고 `assets/photo.jpg`처럼 경로를 적거나 HTTP(S) URL을 사용할 수 있습니다. 예시 링크와 이메일을 실제 주소로 바꿔 주세요.
+`data.json`을 수정합니다. JSON은 주석과 마지막 쉼표를 허용하지 않습니다. 이미지는 `assets` 폴더에 넣고 `assets/photo.jpg`처럼 경로를 적거나 HTTP(S) URL을 사용할 수 있습니다. 배포 서버에서 이미지가 정상적으로 표시되도록 파일명의 대소문자를 정확히 일치시켜 주세요. 예시 링크와 이메일을 실제 주소로 바꿔 주세요.
 
 - `site`: 브라우저 제목(`title`), 페이지 `background`
 - `profile`: 이름(`name`), 계정명(`handle`), 소개(`description`), 이미지(`image`), 이미지 설명(`imageAlt`), 프로필 카드 `background`. 프로필 이미지는 클릭하면 크게 볼 수 있습니다. 텍스트 색상은 각각 `nameColor`, `handleColor`, `descriptionColor`에 `#ffffff` 또는 `rgb(255 255 255 / 80%)` 같은 CSS 색상을 지정합니다. 비우거나 생략하면 기본 색상이 적용됩니다.
